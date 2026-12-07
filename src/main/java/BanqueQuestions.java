@@ -8,7 +8,7 @@ public class BanqueQuestions {
     public static List<Question> getToutesLesQuestions() {
         List<Question> questions = new ArrayList<>();
 
-        // ==================== LINUX (5 questions) ====================
+        // Linux
         questions.add(new Question(
             "Linux",
             "Qu'ont en commun toutes les distributions Linux ?",
@@ -69,7 +69,7 @@ public class BanqueQuestions {
             "enable active le service au boot et --now le démarre immédiatement."
         ));
 
-        // ==================== GIT (5 questions) ====================
+        // Git
         questions.add(new Question(
             "Git",
             "Quelle commande place un fichier modifié dans l'index (staging area) ?",
@@ -120,7 +120,7 @@ public class BanqueQuestions {
             "git revert crée un nouveau commit inverse, ce qui préserve l'historique partagé."
         ));
 
-        // ==================== JENKINS (5 questions) ====================
+        // Jenkins
         questions.add(new Question(
             "Jenkins",
             "Quelle pratique compile et teste automatiquement chaque modification poussée sur le dépôt ?",
@@ -176,7 +176,7 @@ public class BanqueQuestions {
             "Le bloc post { always { ... } } s'exécute systématiquement, même en cas d'échec du stage."
         ));
 
-        // ==================== DOCKER (5 questions) ====================
+        // Docker
         questions.add(new Question(
             "Docker",
             "Quelle phrase décrit le mieux la différence entre une image et un conteneur ?",
@@ -237,7 +237,7 @@ public class BanqueQuestions {
             "L'étape de build compile avec le JDK, puis seul le .jar est copié dans l'image finale (JRE seul)."
         ));
 
-        // ==================== DEVOPS (5 questions) ====================
+        // DevOps
         questions.add(new Question(
             "DevOps",
             "Quelle est la principale limite du modèle Waterfall (en cascade) ?",

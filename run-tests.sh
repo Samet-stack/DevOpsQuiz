@@ -1,10 +1,4 @@
 #!/usr/bin/env bash
-# Compile le code et lance les tests JUnit 5 sans Maven (ticket 8).
-# Utilisable à la main et depuis le Jenkinsfile : code de sortie != 0 si un test échoue.
-#
-# Prérequis : javac/java et le JAR junit-platform-console-standalone (voir INSTALL.md).
-# Variable optionnelle : JUNIT_JAR = chemin du JAR.
-
 set -euo pipefail
 
 cd "$(dirname "$0")"

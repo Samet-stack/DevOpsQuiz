@@ -13,18 +13,11 @@ import java.nio.file.Path;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-/**
- * Tests de bout en bout : on joue de vraies parties en remplaçant le clavier (System.in)
- * par un texte, et on lit ce que l'application affiche.
- * Couvre « calcul du score » et « saisie invalide » du sujet.
- * Les scores sont écrits dans un dossier temporaire (propriété devopsquiz.data).
- */
 class QuizPartieTest {
 
     @TempDir
     Path dossier;
 
-    /** Lance DevOpsQuiz.main avec les saisies données et renvoie tout ce qui est affiché. */
     private String jouer(String saisies) {
         InputStream ancienneEntree = System.in;
         PrintStream ancienneSortie = System.out;
@@ -53,7 +46,6 @@ class QuizPartieTest {
 
     private static final int TOTAL = BanqueQuestions.getParCategorie("Docker").size();
 
-    /** Les questions sont mélangées à chaque partie : on répond donc toujours la même lettre. */
     private String memeReponse(char lettre) {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < TOTAL; i++) {
@@ -62,7 +54,6 @@ class QuizPartieTest {
         return sb.toString();
     }
 
-    /** Nombre de questions Docker dont la bonne réponse est cette lettre (calcul indépendant du jeu). */
     private int nombreDeBonnes(char lettre) {
         int n = 0;
         for (Question q : BanqueQuestions.getParCategorie("Docker")) {

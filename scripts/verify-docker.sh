@@ -1,17 +1,4 @@
 #!/usr/bin/env bash
-# Vérification Docker NON interactive pour le pipeline (ticket 9).
-# Le quiz est un jeu en console : on lui envoie des saisies par un pipe au lieu d'un clavier.
-#
-# Usage : scripts/verify-docker.sh [image]      (image par défaut : devopsquiz:latest)
-# Variable optionnelle : DATA_DIR = dossier des scores dans le conteneur (défaut : /app/data)
-#
-# Vérifie :
-#   1. l'image existe ;
-#   2. l'application démarre, affiche le menu et se ferme proprement (choix 4) ;
-#   3. une saisie invalide produit un log ERROR sans faire planter l'application ;
-#   4. les scores écrits dans le volume survivent à la suppression du conteneur.
-# Code de sortie != 0 dès qu'une vérification échoue (le stage Jenkins échoue alors).
-
 set -uo pipefail
 
 IMAGE="${1:-devopsquiz:latest}"
